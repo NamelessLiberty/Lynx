@@ -1,0 +1,12 @@
+services:
+  lynx:
+    container_name: lynx
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env.lynx
+    ports:
+      - "10007:10007"
+      - "11007:11007"
+    restart: unless-stopped
