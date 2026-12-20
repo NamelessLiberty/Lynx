@@ -6,6 +6,8 @@ services:
       dockerfile: Dockerfile
     env_file:
       - .env.lynx
+    volumes:
+      - ./lynx.json:/app/lynx.json
     ports:
       - "10007:10007"
       - "11007:11007"
