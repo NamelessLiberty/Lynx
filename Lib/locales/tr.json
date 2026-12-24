@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Lynx Ayarları",
+      "description": "Lynx için tercihleri yapılandırın.",
+      "empty": "Henüz Lynx uygulamasına özgü ayar yapılandırılmadı."
+    }
+  }
+}

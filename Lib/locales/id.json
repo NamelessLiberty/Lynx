@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Pengaturan Lynx",
+      "description": "Konfigurasikan preferensi untuk Lynx.",
+      "empty": "Belum ada pengaturan khusus Lynx yang dikonfigurasi."
+    }
+  }
+}

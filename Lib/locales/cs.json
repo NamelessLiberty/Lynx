@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Nastavení Lynx",
+      "description": "Upravte předvolby pro Lynx.",
+      "empty": "Pro Lynx zatím nejsou nastaveny žádné specifické volby."
+    }
+  }
+}

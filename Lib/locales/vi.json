@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Cài đặt Lynx",
+      "description": "Cấu hình tùy chọn cho Lynx.",
+      "empty": "Chưa cấu hình cài đặt riêng cho Lynx."
+    }
+  }
+}

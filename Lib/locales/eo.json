@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Agordoj de Lynx",
+      "description": "Agordu preferojn por Lynx.",
+      "empty": "Neniuj specifaj agordoj por Lynx ankoraŭ estas agorditaj."
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Lynx-innstillinger",
+      "description": "Konfigurer innstillinger for Lynx.",
+      "empty": "Ingen Lynx-spesifikke innstillinger konfigurert ennå."
+    }
+  }
+}

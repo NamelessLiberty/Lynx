@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Lynx 設定",
+      "description": "設定 Lynx 的偏好選項。",
+      "empty": "尚未設定 Lynx 的專屬設定。"
+    }
+  }
+}

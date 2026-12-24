@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Sovelluksen Lynx asetukset",
+      "description": "Määritä sovelluksen Lynx asetukset.",
+      "empty": "Sovellukselle Lynx ei ole vielä määritetty omia asetuksia."
+    }
+  }
+}

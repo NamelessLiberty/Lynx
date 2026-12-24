@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "إعدادات Lynx",
+      "description": "اضبط تفضيلات Lynx.",
+      "empty": "مفيش إعدادات خاصة بـ Lynx مضبوطة لحد دلوقتي."
+    }
+  }
+}

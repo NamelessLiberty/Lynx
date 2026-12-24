@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Podešavanja za Lynx",
+      "description": "Konfigurišite podešavanja za Lynx.",
+      "empty": "Još uvek nisu konfigurisana specifična podešavanja za Lynx."
+    }
+  }
+}

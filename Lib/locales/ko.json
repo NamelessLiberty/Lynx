@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Lynx 설정",
+      "description": "Lynx의 환경설정을 구성합니다.",
+      "empty": "아직 구성된 Lynx 전용 설정이 없습니다."
+    }
+  }
+}

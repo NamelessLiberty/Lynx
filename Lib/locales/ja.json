@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Lynx の設定",
+      "description": "Lynx の環境設定を構成します。",
+      "empty": "Lynx 固有の設定はまだ構成されていません。"
+    }
+  }
+}

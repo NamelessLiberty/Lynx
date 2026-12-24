@@ -1,0 +1,9 @@
+{
+  "lynx": {
+    "settings": {
+      "title": "Setelan Lynx",
+      "description": "Atur preferensi kanggo Lynx.",
+      "empty": "Durung ana setelan khusus Lynx sing diatur."
+    }
+  }
+}
