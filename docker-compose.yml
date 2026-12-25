@@ -7,8 +7,9 @@ services:
     env_file:
       - .env.lynx
     volumes:
-      - ./lynx.json:/app/lynx.json
+      - ./lynx.json:/app/lynx.json:ro
     ports:
-      - "10007:10007"
-      - "11007:11007"
+      # Bound to loopback; use a reverse proxy on the host or shared network for external access.
+      - "127.0.0.1:10007:10007"
+      - "127.0.0.1:11007:11007"
     restart: unless-stopped
