@@ -15,7 +15,7 @@ interface AppConfig {
 
 const rootDir = resolve(import.meta.dir, "..")
 const configPath = resolve(rootDir, "lynx.json")
-const envFilePath = resolve(rootDir, ".env.lynx")
+const envFilePath = resolve(rootDir, "Elysia", ".env")
 const config = JSON.parse(readFileSync(configPath, "utf-8")) as AppConfig
 
 const task = process.argv[2] ?? "dev"

@@ -5,7 +5,7 @@ services:
       context: .
       dockerfile: Dockerfile
     env_file:
-      - .env.lynx
+      - Elysia/.env
     volumes:
       - ./lynx.json:/app/lynx.json:ro
     ports:

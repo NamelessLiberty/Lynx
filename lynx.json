@@ -1,7 +1,10 @@
 {
+  "id": "lynx",
   "name": "Lynx",
+  "shortName": "Lynx",
   "version": "0.1.0",
   "description": "Really advanced discord bot",
+  "gradient": "linear-gradient(135deg, #FFF0DC 0%, #FF9A2E 18%, #FF6A00 40%, #D9500A 56%, #7A2300 80%, #2A0D00 100%)",
   "infisical": {
     "env": "dev",
     "path": "/lynx",
@@ -21,5 +24,22 @@
   "database": {
     "enabled": true
   },
-  "gradient": "linear-gradient(135deg, #FFF0DC 0%, #FF9A2E 18%, #FF6A00 40%, #D9500A 56%, #7A2300 80%, #2A0D00 100%)"
+  "rateLimit": {
+    "window": "1m",
+    "limit": 100
+  },
+  "ui": {
+    "defaultTheme": "amoled",
+    "defaultLocale": "en",
+    "hiddenSidebarRoutes": [
+      "/login",
+      "/register",
+      "/oauth"
+    ],
+    "manifest": {
+      "display": "standalone",
+      "themeColor": "#000000",
+      "backgroundColor": "#000000"
+    }
+  }
 }
