@@ -1,6 +1,6 @@
 services:
   lynx:
-    container_name: lynx
+    container_name: ${COMPOSE_CONTAINER_PREFIX:-}lynx
     build:
       context: .
       dockerfile: Dockerfile
